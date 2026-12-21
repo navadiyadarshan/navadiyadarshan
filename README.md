@@ -19,11 +19,7 @@
 <br />
 
 <!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
-<table>
-<tr>
-<td width="58%" valign="top">
-
-### About me
+## <img src="https://api.iconify.design/lucide/user-round.svg?color=%233B82F6" width="24" height="24" alt="" /> About me
 
 I'm a Full-Stack Developer at **ZarklyX**, where I help build and improve a **social media management SaaS** platform.
 
@@ -33,25 +29,7 @@ My work spans frontend applications, backend APIs, database design, third-party 
 - <img src="https://api.iconify.design/lucide/laptop.svg?color=%233B82F6" width="16" height="16" alt="" /> **Intern Developer**, Keryar · Nov 2025 – Dec 2025
 - <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%23EC4899" width="16" height="16" alt="" /> **BSc Computer Science**, M. B. Patel Science College (SPU) · 8.74 CGPA
 - <img src="https://api.iconify.design/lucide/map-pin.svg?color=%2306B6D4" width="16" height="16" alt="" /> Anand, Gujarat, India
-
-</td>
-<td width="42%" valign="top">
-
-### Quick facts
-
-```yaml
-role:     Full-Stack Developer
-company:  ZarklyX
-focus:    Full-Stack Development
-stack:    [Next.js, Node.js, PostgreSQL]
-infra:    [Linux, Docker, AWS EC2, Nginx]
-mobile:   [React Native, Expo]
-status:   Open for freelance
-```
-
-</td>
-</tr>
-</table>
+- <img src="https://api.iconify.design/lucide/handshake.svg?color=%23F59E0B" width="16" height="16" alt="" /> Open for **freelance and contract work**
 
 <!-- ═══════════════════════════ WHAT I DO ═══════════════════════════ -->
 ## <img src="https://api.iconify.design/lucide/layers.svg?color=%233B82F6" width="24" height="24" alt="" /> What I do
